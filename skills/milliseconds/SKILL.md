@@ -18,7 +18,7 @@ The docs at https://docs.milliseconds.ai are the source of truth. Read the pages
 
 ## Auth and first call
 
-Every `/v1` route needs `Authorization: Bearer sk-ms-...`. Keys come from https://console.milliseconds.ai (free plan: 125 million input tokens per month). Keep the key in `MS_API_KEY`, never in client-side code.
+Every `/v1` route needs `Authorization: Bearer sk-ms-...`. Keys come from https://console.milliseconds.ai (every plan includes 125 million test tokens per month; the Free plan upgrades to Starter to buy production tokens). Keep the key in `MS_API_KEY`, never in client-side code.
 
 ```bash
 curl -s https://api.milliseconds.ai/v1/decision-machine-1/classify \

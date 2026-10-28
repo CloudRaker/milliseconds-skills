@@ -27,7 +27,7 @@ Install the milliseconds.ai skills. In Claude Code run `claude plugin marketplac
 
 The plugin also registers the docs MCP server (`https://docs.milliseconds.ai/_mcp/server`) so the agent can search the live documentation.
 
-Get an API key at [console.milliseconds.ai](https://console.milliseconds.ai/signup). The free plan includes 125 million input tokens per month. Export it as `MS_API_KEY`.
+Get an API key at [console.milliseconds.ai](https://console.milliseconds.ai/signup). Every plan includes 125 million test tokens per month. The Free plan cannot buy credits: upgrade to Starter for production tokens. Export it as `MS_API_KEY`.
 
 ## Use
 
